@@ -1,0 +1,304 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Tiro+Devanagari+Nepali&family=Inter:wght@400;500;600;700;800;900&display=swap');
+
+@theme {
+  --color-primary: #c0392b;
+  --color-primary-dark: #96281b;
+  --color-secondary: #f39c12;
+  --color-accent: #27ae60;
+  --color-nepal-red: #c0392b;
+  --color-nepal-blue: #003893;
+  --color-saffron: #f39c12;
+  --color-maroon: #800000;
+  --color-gold: #d4af37;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+html, body, #root {
+  width: 100%;
+  min-height: 100vh;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: #fdf6ec;
+  background-image:
+    radial-gradient(circle at 20% 50%, rgba(192, 57, 43, 0.04) 0%, transparent 50%),
+    radial-gradient(circle at 80% 20%, rgba(243, 156, 18, 0.04) 0%, transparent 50%);
+}
+
+/* Nepali Mandala / Dhaka pattern border utility */
+.nepal-border {
+  border-image: repeating-linear-gradient(
+    90deg,
+    #c0392b 0px, #c0392b 8px,
+    #d4af37 8px, #d4af37 16px,
+    #003893 16px, #003893 24px,
+    #d4af37 24px, #d4af37 32px
+  ) 4;
+  border-width: 4px;
+  border-style: solid;
+}
+
+/* Dhaka fabric stripe pattern */
+.dhaka-stripe {
+  background: repeating-linear-gradient(
+    45deg,
+    #c0392b,
+    #c0392b 3px,
+    #d4af37 3px,
+    #d4af37 6px,
+    #003893 6px,
+    #003893 9px,
+    #d4af37 9px,
+    #d4af37 12px
+  );
+}
+
+/* Nepali decorative divider */
+.nepal-divider {
+  height: 6px;
+  background: linear-gradient(90deg,
+    #c0392b 0%, #c0392b 25%,
+    #d4af37 25%, #d4af37 50%,
+    #003893 50%, #003893 75%,
+    #d4af37 75%, #d4af37 100%
+  );
+  border-radius: 3px;
+}
+
+/* Rangoli / Mandala decorative ring */
+.mandala-ring {
+  background: conic-gradient(
+    #c0392b 0deg 45deg,
+    #d4af37 45deg 90deg,
+    #003893 90deg 135deg,
+    #d4af37 135deg 180deg,
+    #c0392b 180deg 225deg,
+    #d4af37 225deg 270deg,
+    #003893 270deg 315deg,
+    #d4af37 315deg 360deg
+  );
+}
+
+/* Pashmina card texture */
+.pashmina-card {
+  background: linear-gradient(135deg, #fff9f0 0%, #fff3e0 50%, #fff9f0 100%);
+  border: 1px solid rgba(212, 175, 55, 0.3);
+  box-shadow: 0 4px 20px rgba(192, 57, 43, 0.08), 0 1px 4px rgba(212, 175, 55, 0.15);
+}
+
+/* Tika red dot accent */
+.tika-dot::before {
+  content: '●';
+  color: #c0392b;
+  margin-right: 6px;
+  font-size: 0.6em;
+}
+
+/* Himalayan gradient hero */
+.himalaya-gradient {
+  background: linear-gradient(135deg,
+    #c0392b 0%,
+    #96281b 30%,
+    #800000 60%,
+    #c0392b 100%
+  );
+}
+
+/* Saffron glow button */
+.btn-saffron {
+  background: linear-gradient(135deg, #f39c12, #e67e22);
+  color: white;
+  font-weight: 700;
+  border-radius: 12px;
+  padding: 10px 24px;
+  transition: all 0.2s;
+  box-shadow: 0 4px 15px rgba(243, 156, 18, 0.4);
+}
+.btn-saffron:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 6px 20px rgba(243, 156, 18, 0.5);
+}
+
+/* Nepal flag red button */
+.btn-nepal {
+  background: linear-gradient(135deg, #c0392b, #96281b);
+  color: white;
+  font-weight: 700;
+  border-radius: 12px;
+  padding: 10px 24px;
+  transition: all 0.2s;
+  box-shadow: 0 4px 15px rgba(192, 57, 43, 0.4);
+}
+.btn-nepal:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 6px 20px rgba(192, 57, 43, 0.5);
+}
+
+/* Decorative top stripe (like Nepali flag top) */
+.flag-stripe {
+  height: 5px;
+  background: linear-gradient(90deg, #003893 0%, #003893 50%, #c0392b 50%, #c0392b 100%);
+}
+
+/* Lotus card */
+.lotus-card {
+  background: white;
+  border-radius: 20px;
+  border: 1px solid rgba(212, 175, 55, 0.25);
+  box-shadow:
+    0 2px 8px rgba(192, 57, 43, 0.06),
+    0 8px 24px rgba(0, 0, 0, 0.06);
+  transition: all 0.25s ease;
+}
+.lotus-card:hover {
+  transform: translateY(-3px);
+  box-shadow:
+    0 8px 24px rgba(192, 57, 43, 0.12),
+    0 16px 40px rgba(0, 0, 0, 0.08);
+  border-color: rgba(192, 57, 43, 0.3);
+}
+
+/* Gold shimmer text */
+.gold-text {
+  background: linear-gradient(135deg, #d4af37, #f39c12, #d4af37);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* Scrollbar hide */
+.scrollbar-hide::-webkit-scrollbar { display: none; }
+.scrollbar-hide { -ms-overflow-style: none; scrollbar-width: none; }
+
+/* Status badge animations */
+@keyframes pulse-red {
+  0%, 100% { box-shadow: 0 0 0 0 rgba(192, 57, 43, 0.4); }
+  50% { box-shadow: 0 0 0 8px rgba(192, 57, 43, 0); }
+}
+.pulse-nepal { animation: pulse-red 2s infinite; }
+
+/* Nepali pattern background for hero sections */
+.nepal-pattern-bg {
+  background-color: #c0392b;
+  background-image:
+    radial-gradient(circle at 25% 25%, rgba(212, 175, 55, 0.15) 0%, transparent 40%),
+    radial-gradient(circle at 75% 75%, rgba(0, 56, 147, 0.1) 0%, transparent 40%),
+    url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23d4af37' fill-opacity='0.08'%3E%3Cpath d='M30 0l5 10h10l-8 6 3 10-10-7-10 7 3-10-8-6h10z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+}
+
+/* Thangka-inspired card header */
+.thangka-header {
+  background: linear-gradient(135deg, #96281b 0%, #c0392b 50%, #800000 100%);
+  position: relative;
+  overflow: hidden;
+}
+.thangka-header::before {
+  content: '';
+  position: absolute;
+  top: -50%;
+  left: -50%;
+  width: 200%;
+  height: 200%;
+  background: radial-gradient(circle, rgba(212, 175, 55, 0.1) 0%, transparent 60%);
+  pointer-events: none;
+}
+
+/* Khukuri divider icon */
+.section-title {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-weight: 800;
+  color: #2d1a0e;
+}
+.section-title::before,
+.section-title::after {
+  content: '';
+  flex: 1;
+  height: 2px;
+  background: linear-gradient(90deg, transparent, #d4af37, transparent);
+}
+
+/* Input focus ring - Nepal red */
+input:focus, select:focus, textarea:focus {
+  outline: none;
+  ring: 2px;
+  ring-color: #c0392b;
+  border-color: #c0392b !important;
+  box-shadow: 0 0 0 3px rgba(192, 57, 43, 0.15);
+}
+
+/* Token badge */
+.token-badge {
+  background: linear-gradient(135deg, #d4af37, #f39c12);
+  color: white;
+  font-weight: 900;
+  border-radius: 12px;
+  padding: 8px 16px;
+  box-shadow: 0 4px 12px rgba(212, 175, 55, 0.4);
+  letter-spacing: 0.5px;
+}
+
+/* Admin sidebar */
+.admin-sidebar {
+  background: linear-gradient(180deg, #1a0a05 0%, #2d1a0e 50%, #1a0a05 100%);
+}
+
+/* ── Dark Mode ─────────────────────────────────────────────────────────── */
+.dark body {
+  background-color: #1a0f0a;
+  background-image:
+    radial-gradient(circle at 20% 50%, rgba(192, 57, 43, 0.08) 0%, transparent 50%),
+    radial-gradient(circle at 80% 20%, rgba(243, 156, 18, 0.06) 0%, transparent 50%);
+}
+.dark .pashmina-card {
+  background: linear-gradient(135deg, #2d1a0e 0%, #3d2415 50%, #2d1a0e 100%);
+  border-color: rgba(212, 175, 55, 0.2);
+  box-shadow: 0 4px 20px rgba(0,0,0,0.4);
+}
+.dark .lotus-card {
+  background: #2d1a0e;
+  border-color: rgba(212, 175, 55, 0.2);
+}
+.dark .lotus-card:hover { border-color: rgba(192, 57, 43, 0.5); }
+.dark input, .dark select, .dark textarea {
+  background-color: #3d2415 !important;
+  color: #f5e6d0 !important;
+  border-color: rgba(212, 175, 55, 0.3) !important;
+}
+.dark input::placeholder, .dark textarea::placeholder { color: #a07850 !important; }
+.dark .text-gray-800 { color: #f5e6d0 !important; }
+.dark .text-gray-700 { color: #e8d5b0 !important; }
+.dark .text-gray-600 { color: #c9a87a !important; }
+.dark .text-gray-500 { color: #a07850 !important; }
+.dark .text-gray-400 { color: #8a6040 !important; }
+.dark .bg-white { background-color: #2d1a0e !important; }
+.dark .bg-amber-50 { background-color: #1f1008 !important; }
+.dark .bg-gray-50 { background-color: #251208 !important; }
+.dark .bg-gray-100 { background-color: #2d1a0e !important; }
+.dark .bg-red-50 { background-color: #3d1010 !important; }
+.dark .bg-amber-100 { background-color: #3d2415 !important; }
+.dark .bg-green-50 { background-color: #0f2d15 !important; }
+.dark .border-amber-200 { border-color: rgba(212,175,55,0.25) !important; }
+.dark .border-gray-200 { border-color: rgba(255,255,255,0.1) !important; }
+.dark .divide-amber-50 > * { border-color: rgba(212,175,55,0.1) !important; }
+.dark .border-amber-100 { border-color: rgba(212,175,55,0.15) !important; }
+.dark .bg-gray-900 { background-color: #0d0604 !important; }
+.dark .section-title { color: #f5e6d0; }
+.dark .section-title::before, .dark .section-title::after {
+  background: linear-gradient(90deg, transparent, rgba(212,175,55,0.4), transparent);
+}
+
+/* Festive tag */
+.festive-tag {
+  background: linear-gradient(135deg, #c0392b, #e74c3c);
+  color: white;
+  font-size: 11px;
+  font-weight: 700;
+  padding: 2px 8px;
+  border-radius: 20px;
+  letter-spacing: 0.5px;
+}

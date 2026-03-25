@@ -1,0 +1,10 @@
+{
+  "name": "thakalibite",
+  "version": "1.0.0",
+  "description": "Smart Nepali Canteen Management System",
+  "scripts": {
+    "dev": "start cmd /k \"cd server && npm run dev\" && start cmd /k \"cd client && npm run dev\"",
+    "seed": "cd server && node seed.js",
+    "install:all": "cd server && npm install && cd ../client && npm install"
+  }
+}
